@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "516868880809",
+    "project_id": "herpesdetect",
+    "storage_bucket": "herpesdetect.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:516868880809:android:2a21fdf702193d6fb5acb8",
+        "android_client_info": {
+          "package_name": "com.example.herpes_detect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDSZFN62tmvLJ_Ts3s9E1-DC0wd4Ef-vHg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
